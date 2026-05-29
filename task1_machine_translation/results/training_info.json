@@ -1,0 +1,49 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "lora_config": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ],
+    "bias": "none"
+  },
+  "training_config": {
+    "batch_size": 1,
+    "gradient_accumulation": 8,
+    "effective_batch_size": 8,
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "max_seq_length": 256,
+    "optimizer": "paged_adamw_8bit",
+    "fp16": false,
+    "gradient_checkpointing": true
+  },
+  "quantization": {
+    "load_in_4bit": true,
+    "compute_dtype": "bfloat16",
+    "quant_type": "nf4",
+    "double_quant": true
+  },
+  "parameters": {
+    "total": 4363064832,
+    "trainable": 10092544,
+    "percentage": 0.23131776374209054
+  },
+  "hardware": {
+    "gpu": "NVIDIA RTX 3060 Ti",
+    "vram": "8 GB",
+    "quantization": "QLoRA (4-bit NF4)",
+    "precision": "FP16 mixed precision"
+  },
+  "training_results": {
+    "global_step": 3564,
+    "training_loss": 0.9593438240547908,
+    "runtime_seconds": 19776.3598,
+    "samples_per_second": 1.441
+  }
+}

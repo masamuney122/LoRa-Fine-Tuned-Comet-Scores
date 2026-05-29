@@ -1,0 +1,847 @@
+{
+  "accuracy": 0.5428571428571428,
+  "total_questions": 105,
+  "correct": 57,
+  "results": [
+    {
+      "question": "Denizcilikte öne çıkan ............. Beyliği Balıkesir bölgesinde kuruldu. Osmanlı Devleti’ne .............. döneminde katıldı. Bu beyliğin Osmanlı Devletine katılmasıyla Osmanlı Devleti’nde donanma gücü oluşturuldu. Yukarıdaki metinde boş bırakılan yerlere aşağıdakilerden hangisi getirilmelidir?",
+      "correct_answer": "A",
+      "predicted_answer": "E",
+      "is_correct": false,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Osmanlı Devleti’nin kuruluşu ile ilgili birçok tez ortaya atılmıştır. Bu tezler arasında birbiriyle benzer fikirler olmakla beraber birbirinden oldukça farklı bakış açılarını temsil eden görüşler de ortaya atılmıştır. Bu doğrultuda Tarihçi Colin İmber’in görüşleri “Osmanlıların kökenleri hakkındaki eski ya da çağdaş kuramların hiçbiri kesinlikle kanıtlanamaz. Osman Gazi hakkındaki geleneksel hikâyelerin neredeyse tümü hayal ürünüdür. Çağdaş bir tarihçinin yapabileceği en iyi şey, Osmanlı tarihinin başlangıcının bir kara delikten ibaret olduğunu kabul etmek olacaktır.” şeklindedir. Ancak 15. yüzyılda Aşıkpaşazade Osmanlı Tarihi eserini nasıl yazdığını şu cümlelerle ifade etmiştir: \"Kendimden önce yazılmış eserleri inceledim. Bu inceleme sonucunda önceki dönemleri kaleme aldım.\" Buna göre, Tarihçi Colin İmber ve Aşıkpaşazade’nin görüşleri dikkate alındığında aşağıdakilerden hangisine ulaşılamaz?",
+      "correct_answer": "E",
+      "predicted_answer": "C",
+      "is_correct": false,
+      "raw_response": "C",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Aşağıdakilerden hangisi İstanbul İsyanları’nın sonuçlarından biri değildir?",
+      "correct_answer": "D",
+      "predicted_answer": "B",
+      "is_correct": false,
+      "raw_response": "B",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "SSCB'nin 1991'de dağılmasından sonra Rusya'nın girişimiyle kurulan teşkilat aşağıdakilerden hangisidir?  ",
+      "correct_answer": "C",
+      "predicted_answer": "C",
+      "is_correct": true,
+      "raw_response": "C",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Cüveynî “Tarih-i Cihangüşa” adlı eserinde Uygur bölgesini gezerken rastladığı garip işaretlerle yazılmış taşlardan söz etmektedir. Daha sonra Danimarkalı Messerschmidt’in (Mesırşmit) 1721’de bu eseri görerek Avrupa bilim camiasına tanıtması üzerine birçok bilim adamı bu yazıların kime ait olduğu hakkında tahminlerde bulunmuştur. Bu bilim insanlarının bazıları bu yazıların; Prusyalılara, İskitlere, Yunanlara ve Latinlere ait olduğunu ileri sürmüştür. Bölgeye giden birçok araştırmacı burada kazılar yaparak yeni kalıntılar tespit etmiştir. Kitabelerin okunuşunu ilk çözen Danimarkalı W. Thomsen (V. Tomsen) olmuş, Türklerin yaşantılarına, töresine, kültürüne ve devlet yönetimine dair bilgilerle birlikte bu abidelerin Türklere ait olduğunu tüm dünyaya duyurmuştur. Metne göre, tarih biliminin aşağıdaki hangi bilim dalından yararlandığı söylenemez?",
+      "correct_answer": "B",
+      "predicted_answer": "B",
+      "is_correct": true,
+      "raw_response": "B",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Selçukluların Anadolu akınları öncesinde Bizans Anadolu’da hâkim durumda idi. Özellikle Bizans Devleti’nin gücünün zayıfladığı dönemlerde şehir ve kasabaların birçoğu, askerî garnizon özelliğindeydi. Anadolu’da, garnizona dönüştürülen şehirlerin geliştirilmesi ve birçok yeni yerleşim yerinin kurulması için çaba sarf edildi. Bir ülkede hâkimiyetin kalıcı ve devamlı olabilmesi için sadece askerî güç ve üstünlük yeterli olmamaktaydı. Aynı zamanda idari teşkilatlar kurmak ve kalıcı kültür eserleri meydana getirmek de gerekmekteydi. Yukarıdaki metne göre aşağıda verilen bilgilerden hangisine ulaşılamaz?",
+      "correct_answer": "D",
+      "predicted_answer": "D",
+      "is_correct": true,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Malazgirt Savaşı’ndan sonra Anadolu’da kurulan ilk Türk beyliklerinin;  I. Türk-İslam kültürünü yansıtan eserler yapmaları, II. Yeni yerleşim birimlerini kurmaları ve buralara Türkçe isimler vermeleri, III. Haçlılara karşı Anadolu’yu savunmaları faaliyetlerinden hangilerinin Anadolu’nun Türkleşmesinde etkili olduğu söylenebilir?",
+      "correct_answer": "E",
+      "predicted_answer": "E",
+      "is_correct": true,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Türkiye tarihi açısından “Miryokefalon Savaşı” önemli bir dönüm noktasıdır. Bu savaşın sonuçları arasında aşağıdakilerden hangisi gösterilemez?",
+      "correct_answer": "E",
+      "predicted_answer": "E",
+      "is_correct": true,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Türkiye Selçuklu Devleti döneminde;  - Kervansaraylar yapılması, -   Ahi teşkilatının kurulması, -   Köylülere toprak dağıtılması, - Medreseler açılması faaliyetleri aşağıdaki alanlarla eşleştirildiğinde hangisi dışarıda kalır?",
+      "correct_answer": "E",
+      "predicted_answer": "A",
+      "is_correct": false,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Malazgirt Savaşı sonrası Anadolu’ya sahip olan Türkler, siyasi, askerî ve demografik açı­dan birçok değişimin yaşanmasına neden olmuşlardır. Bu durumun aşağıdaki sonuçlardan hangisinin oluşumuna neden olduğu söylenemez?",
+      "correct_answer": "C",
+      "predicted_answer": "A",
+      "is_correct": false,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "III. Haçlı Seferi’nin düzenlenme nedeni .............. Hıttin Savaşı ile Kudüs’ü Haçlılardan geri almasıdır. Ancak Haçlılar amaçlarına ulaşamamışlardır. Yukarıdaki cümlede boş bırakılan yere aşağıdaki hükümdarlardan hangisi yazılmalıdır?",
+      "correct_answer": "A",
+      "predicted_answer": "D",
+      "is_correct": false,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Büyük Selçuklu sultanı Tuğrul Bey zamanında batı seferlerine önem verilmiş, Oğuz boyları Anadolu yönüne sevk edilmiştir. Buna göre, Büyük Selçukluların batı yönünde akınlar yapmalarında,  I. Fatimîlere karşı bölgeyi savunmak, II. İslamiyet’i batıya doğru yaymak, III. Oğuz boyları için yurt sağlamak amaçlarından hangileri etkili olmuştur?",
+      "correct_answer": "D",
+      "predicted_answer": "E",
+      "is_correct": false,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Karacahisar’ın fethinden sonra Dursun Fakih, Karacahisar’da birtakım düzenlemeler yapılması için Osman Bey’in, Selçuklu sultanından izin alması gerektiğini söylemesi üzerine Osman Bey buna karşı çıkarak: “Bu şehri ben kendi kılıcımla aldım. Bunda sultanın ne hakkı var ki ondan izin alayım? Ona sultanlık veren Allah, bana da gaza ile hanlık verdi. Eğer o, ben Selçuk hanedanındanım derse ben de Gök Alp oğluyum derim. Eğer bu ülkeye ben onlardan önce geldim derse Süleyman Şah dedem de ondan evvel geldi.\" demiştir. Böylece Osman Bey, kazandığı başarıların kendisine vermiş olduğu güç ile kendisinden üstün olan Selçuklu sultanının onayını almadan hareket etmeye başlamıştır. Bu parçadan hareketle, Türklerde hâkimiyet anlayışı ile ilgili aşağıdakilerden hangisi söylenemez?",
+      "correct_answer": "D",
+      "predicted_answer": "E",
+      "is_correct": false,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Bizans sınırında bir uç beyliği olarak kurulan Osmanlı Beyliği’ni kısa sürede bir devlet hâline getiren Osman Bey’in, Türk töresine uygun olarak fethedilen yerleri fetheden kişiye dirlik olarak vermesinin aşağıdakilerden hangisine yönelik olduğu savunulabilir?",
+      "correct_answer": "B",
+      "predicted_answer": "C",
+      "is_correct": false,
+      "raw_response": "C",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Osmanlı Devleti'nin Balkan topraklarındaki varlığı 1353’te Çimpe Kalesi’nin alınmasıyla başlamış, tarihî süreç içerisinde Balkan topraklarının tamamı Osmanlı hâkimiyetine girmiş, XX. yüzyılın başlarına kadar bu hâkimiyet devam etmiştir. Osmanlı Devleti'nin Balkanlarda uyguladığı idari, dinî, ekonomik ve nüfus politikaları bu hâkimiyetin kalıcı hâle gelmesinde etkili olmuştur. Bu parçaya göre, aşağıdakilerden hangisi Osmanlı Devleti'nin Bal­kanlardaki varlığını XX. yüzyılın başlarına ka­dar sürdürmesini sağlayan etkenlerden biri değildir?",
+      "correct_answer": "B",
+      "predicted_answer": "A",
+      "is_correct": false,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Aşağıdakilerden hangisi Osmanlı Devleti’nin konargöçerleri iskân ederek (yerleştirerek) ulaşmak istediği amaçlar arasında yer almaz?",
+      "correct_answer": "C",
+      "predicted_answer": "C",
+      "is_correct": true,
+      "raw_response": "C",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Kuruluş sürecinde Osmanlı askerî gücünü din uğruna savaşan gazi ve dervişler de oluştururdu. Bu savaşçılar fetihlerde ve fethedilen yerlerin Türkleşip İslamlaşmasında bölge halkıyla kaynaşmada önemli rol oynarlardı. Seferlerden haberdar olan bu gruplar uçlara gelerek fethedilen yerlerde devletin kalıcılığını sağlarlardı. Bu bilgilere göre gazi ve dervişler için;  I. Gönüllü savaşan gruplardan oluşmuşlardır, II. Halkın gönlünü kazanmaya çalışmışlardır, III. Fethedilen bölgelere manevi destek sağlamışlardır, IV. Ücretli savaşçıları oluşturmuşlardır gibi yargılardan hangileri gazi ve dervişlerin özellikleri arasında gösterilebilir?",
+      "correct_answer": "E",
+      "predicted_answer": "E",
+      "is_correct": true,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Osmanlı Beyliği’nde askerî birliklerden; I. alplar ve gaziler, II. yaya ve müsellemler, III. yeniçeriler hangileri Osman Gazi’nin etrafında toplanarak ilk savaşçı sınıfı oluşturmuştur?",
+      "correct_answer": "A",
+      "predicted_answer": "E",
+      "is_correct": false,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Orhan Bey döneminde oluşturulan daimî ordu aşağıdakilerden hangisidir?",
+      "correct_answer": "D",
+      "predicted_answer": "D",
+      "is_correct": true,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Avrupa’da, feodalite sistemi içerisinde köle-çiftçi sınıfı görülürken Osmanlı Devleti’nde uygulanan tımar sistemi içerisinde böyle bir yapı oluşmamıştır. Tımar sisteminin uygulandığı Osmanlı Devleti’nde feodal bir yapı oluşmamasının nedeni aşağıdakilerden hangisidir?",
+      "correct_answer": "A",
+      "predicted_answer": "A",
+      "is_correct": true,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "İlk Türk İslam Devletleri’nde esir düşen yada satın alınan çocuklar, “gulamhane’’ denilen yerde yetiştirilirdi. Bu çocuklar arasında Türklerde vardı. Burada eğitilen çocuklar zamanı gelince hem askerî hem idari görevlere getirilirdi. Bunlar Türk-İslam Devletleri ordusunun en önemli kısmı olan “Hassa Ordusu’’nu da oluştururlardı. Bir kısmı da sultanın özel muhafız birliğine yani “Gulâman-ı Saray Teşkilatı’’na seçilirdi. Saray gulamları yılda dört kez maaş alırlardı. Gulam sisteminin benzerleri, Türk-İslam Devletleri’nde çeşitli isimlerle devam etmiştir. Osmanlı Devleti, devletin asker ve yönetici ihtiyacını karşılamak için gulam sistemini daha da geliştirerek uygulamıştır. Devşirme sistemi ismini alan, bu sisteme göre Osmanlı, Hristiyan ailelerin erkek çocuklarından sağlıklı ve zeki olanlarını seçerek İstanbul'a getirir ve çok iyi bir eğitim döneminden sonra kabiliyetlerine göre onlara askerîye veya bürokraside görev verirdi. Askerî sınıfta yer alanlar “kapıkulu ocakları” adı altında görev yaparlardı. Bu ocak içinde yer alan yeniçeriler hükümdarın korunması dahil askerlikle ilgili bir çok alanda görev yapmışlardır. Yeniçerilerde askerlik bir meslek haline gelmiştir. Bu parçadan hareketle aşağıdaki yargılardan hangisine ulaşılamaz?",
+      "correct_answer": "B",
+      "predicted_answer": "D",
+      "is_correct": false,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Osmanlı Devleti’nde  “Kapıkulu Askerleri”  olarak adlandırılan askerî birliğin özellikleri arasında aşağıdakilerden hangisi bulunmaz?",
+      "correct_answer": "C",
+      "predicted_answer": "C",
+      "is_correct": true,
+      "raw_response": "C",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Osmanlı coğrafyasında kültürün, söz ve yazı olmak üzere iki temel taşıyıcısı vardı. Sistematik öğretim kurumlarında eğitim alan ilmiye ve saray çevreleri yazılı kültüre daha çok hakim iken, tekkelerdeki akşam sohbetlerinde hocaları dinleyen halk sözlü ürünlerle kültürleniyordu. Bunlar neticesinde doğal olarak dili ağır olan bir saray edebiyatı ile dili daha sade olan bir halk edebiyatı ortaya çıkmıştı. Ancak bu iki kültür arasındaki biçimsel farklılık, içerikteki birlikteliğe engel olmuyordu. Çünkü halka sade dille kültür aktarımı yapan hocalar da, yazılı kültür ürünlerinden besleniyorlardı. Bu bilgilere dayanarak; I.  Osmanlı coğrafyasında birbirinin zıttı olan kültürel bir tabakalaşma söz konusuydu, II.  $. Sarayı Osmanlı’da yazılı kültürün üretildiği önemli merkezlerden biriydi,$ III. Osmanlı coğrafyasında üretilen sözlü edebiyat ürünleri yazılı kültürden bağımsız olarak gelişmişti yargılarından hangilerine ulaşılabilir?",
+      "correct_answer": "B",
+      "predicted_answer": "E",
+      "is_correct": false,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": " - Safevilerin Doğu Anadolu'daki varlığına son verilmiştir. - Erbil, Musul ve Kerkük Osmanlı Devleti'ne bağlanmıştır. - Tebriz - Bursa İpek Yolu'nun denetimi Osmanlıların eline geçmiştir. Yukarıda verilen gelişmeler aşağıdaki savaşlardan hangisinin sonuçları arasında gösterilebilir? ",
+      "correct_answer": "C",
+      "predicted_answer": "A",
+      "is_correct": false,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Osmanlı Devleti, doğuda ve güneyde Akkoyunlar, Karakoyunlular, Safeviler ve Memlük Devleti ile mücadele etmiştir. Osmanlı devletinin bu mücadelesinin sebepleri arasında; I. Türk İslam birliğini gerçekleştirmek,  \r\nII. Ticaret yollarının güvenliğini sağlamak,  \r\nIII. Mutlak monarşiyi hâkim kılmak gibi etkenlerden hangileri bulunmaz?",
+      "correct_answer": "C",
+      "predicted_answer": "D",
+      "is_correct": false,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "İngiltere Kraliçesi I. Elizabeth, XVI. yüzyılda İspanyol tehlikesi karşısında \"Büyük Türk\" ile ittifak arayışındaydı.  Buna göre, I. Elizabeth’in ittifak arayışında olduğu “Büyük Türk” hangi Osmanlı padişahıdır?",
+      "correct_answer": "D",
+      "predicted_answer": "D",
+      "is_correct": true,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Divân-ı Hümâyun, Osmanlı Devleti’nin kuruluş döneminden itibaren devlet işlerinin görülmesinden birinci derece sorumlu kurumdu. Devletin siyasi, idari, mali, hukuki her türlü işleri burada padişah adına görüşülüp onun adına kararlar alınırdı. Türkiye Selçuklu Devleti’nin hükümet teşkilatı örnek alınarak oluşturulan Divân-ı Hümâyun'un Fatih Sultan Mehmet tarafından yapılan düzenlemelerle işlevi daha da arttırılarak 1454 senesine kadar her gün yapılan divan toplantıları haftada dört gün yapılmaya başlandı. Bu bilgilere dayanarak, aşağıdakilerden hangisinin Divân-ı Hümâyun'un özelliklerinden biri olduğu söylenemez?",
+      "correct_answer": "A",
+      "predicted_answer": "B",
+      "is_correct": false,
+      "raw_response": "B",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Osmanlı Devleti'nde mülkiyeti devlete ait olan topraklara verilen ad aşağıdakilerden hangisidir?",
+      "correct_answer": "A",
+      "predicted_answer": "A",
+      "is_correct": true,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Osmanlı Devleti’nde Müslüman şehir esnafı lonca adı verilen teşkilata bağlı olarak faaliyetlerde bulunurdu. Esnaf üye olduğu loncanın denetimi ve koruması altında olurdu. Buna göre aşağıdakilerden hangisi lonca sisteminin uygulamaları arasında gösterilemez?",
+      "correct_answer": "B",
+      "predicted_answer": "B",
+      "is_correct": true,
+      "raw_response": "B",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Bilgi :  Fatih Dönemi'nde vakfiyesi olan hastaneler bulunmaktadır. “...hastanede (Dâru'ş-şifâ) muhtaç kimseler bakılır ve bedava ilaç verilirdi. İçinde iki âlim ve tecrübeli doktor, bir kehhâl (göz doktoru), bir cerrâh (operatör), bir eczacı hazır bulunurdu. Ecza mahzeni muhafızı ve idare işlerine bakan bir emin ile vekili, iki hastane aşçısı, kapıcı ve iki hastabakıcı hastane personelini teşkil etmekte idi. Vakfiyede hastalara tatlı muamele olunması özellikle işaret olunmuştur.” Durum :  Vakıflar Genel Müdürlüğü'nün gerçekleştirdiği çeşitli sosyal hizmetlerden birisi de aşevi hizmetidir. Aşevi diğer adı ile imaret, yoksullara yiyecek dağıtılmak üzere kurulmuş olan hayırevi olup bugün Vakıflar Genel Müdürlüğü'nce işletilen İstanbul Eyüp'te hizmet veren bir aşevimiz bulunmaktadır. Eyüp İmaretimizde günde iki bin kişiye sıcak yemek verilmektedir. Yukarıda verilen bilgi ve duruma göre aşağıdakilerden hangisi söylenebilir?",
+      "correct_answer": "A",
+      "predicted_answer": "A",
+      "is_correct": true,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Osmanlı Devleti ile Avusturya arasında yapılan; I. 1533 İstanbul Antlaşması ile Avusturya hükümdarı Osmanlı vezir-i âzamına denk sayılacak, II. 1606 Zitvatorok Antlaşması ile Avusturya hükümdarı protokol bakımından Osmanlı padişahına denk sayılacak antlaşma hükümleri dikkate alındığında Osmanlı-Avusturya ilişkileri hakkında aşağıdaki yargılardan hangisine ulaşılabilir?",
+      "correct_answer": "E",
+      "predicted_answer": "E",
+      "is_correct": true,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Zitvatorok Antlaşması ile Osmanlılar, Macaristan’da durumunu korumuş hatta Eğri ve Kanije adlarında iki yeni beylerbeylik oluşturmuştur. Fakat Osmanlılar; eski Macaristan Krallığı’ndan, Habsburglarda kalan yerler üzerindeki iddialarından ve bunun için ödenen yıllık 30 bin altın vergiden vazgeçmiştir. Osmanlı padişahının, rakibini “Caesar” unvanıyla kendisiyle eşit bir hükümdar olarak tanıması ve antlaşmayı yirmi yıl için imzalaması, Osmanlı Devleti’nin artık Kanuni Sultan Süleyman Dönemi’ndeki büyük iddialarından vazgeçtiğini göstermiştir. Verilen antlaşma maddelerine göre aşağıdaki yargılardan hangisine ulaşılamaz?",
+      "correct_answer": "E",
+      "predicted_answer": "B",
+      "is_correct": false,
+      "raw_response": "B",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Coğrafi Keşiflerle sömürgeler elde eden Avrupalı devletler zamanla birbirleriyle de rekabete girmiştir. Bu süreçte Osmanlı Devleti aşağıdaki politikalardan hangisini izlemiştir?",
+      "correct_answer": "C",
+      "predicted_answer": "C",
+      "is_correct": true,
+      "raw_response": "C",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Avusturya, Malta, Lehistan, Venedik ve Rusya 1683’te güçlerini birleştirerek Kutsal İttifak’ı oluşturmuştur. Kutsal İttifak ile Osmanlı Devleti arasında 1699’a kadar yaşanan savaşlardan Osmanlı Devleti yenik çıkmış ve geniş oranda toprak kaybetmiştir. Bu bilgiler doğrultusunda aşağıdaki yargıların hangisine ulaşılabilir?",
+      "correct_answer": "E",
+      "predicted_answer": "E",
+      "is_correct": true,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Osmanlı Devleti ile Avusturya arasında 1596 yılında yapılan Haçova Savaşı’ndan sonra Zitvatorok Antlaşması imzalanmıştır. Bu antlaşma ile; I. Eğri, Kanije ve Estergon Kaleleri Osmanlı’da kalacak, II.   Avusturya; Osmanlı Devleti’ne bir defaya mahsus savaş tazminatı ödeyecek, III.   Avusturya arşidükü protokol bakımından Osmanlı padişahına denk sayılacak maddelerine göre aşağıdaki yargılardan hangisine ulaşılabilir?",
+      "correct_answer": "D",
+      "predicted_answer": "D",
+      "is_correct": true,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "XV. yüzyılın ikinci yarısından itibaren Avrupa'da ateşli silahlar etkin bir şekilde kullanılmaya başlanmıştır. Bu durumun;  I. Surların aşılabilir hâle gelmesine, II. Feodalitenin zayıflamasına, III. Sömürgecilik çağının yaşanmasına gelişmelerinden hangilerine zemin hazırladığı söylenebilir?",
+      "correct_answer": "E",
+      "predicted_answer": "E",
+      "is_correct": true,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Akdeniz’de kıyısı bulunan ülkeler, Coğrafi Keşifler öncesinde ticarî açıdan önemli gelirlere sahipken, keşifler sonrası Atlas Okyanusu’na komşu olan ülkelerin ticareti gelişince Akdeniz ticareti eski önemini yitirdi.   Yukardaki bilgiler dikkate alındığında aşağıdaki yargılardan hangisine ulaşılamaz?",
+      "correct_answer": "E",
+      "predicted_answer": "D",
+      "is_correct": false,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "I.   İç isyanlara ortam hazırlamıştır. II.   Köylünün toprağını terk etmesine sebep olmuştur. III. Vergilerini ödemeyenlerin topraklarına el konulmuştur. IV.   Halkın devlete olan güveni sarsılmıştır. Bu gelişmeler Osmanlı Devleti'nin $uyguladığı $aşağıdaki sistemlerden hangisinin sonucu olarak söylenebilir? ",
+      "correct_answer": "E",
+      "predicted_answer": "B",
+      "is_correct": false,
+      "raw_response": "B",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Aşağıda verilen kavram ve açıklamalarından hangisi yanlış verilmiştir?",
+      "correct_answer": "C",
+      "predicted_answer": "C",
+      "is_correct": true,
+      "raw_response": "C",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Coğrafi Keşifler Osmanlı Devleti'ni öncelikle hangi alanda etkilemiştir? ",
+      "correct_answer": "B",
+      "predicted_answer": "D",
+      "is_correct": false,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "I. Avrupa’ya giden elçiler Avrupa diplomasisi, sanatı, sanayisi, tarımı, askerî gücü ve teknolojisi hakkında İstanbul’a rapor sundular. II. Geleneksel alçak divanların yerini koltuk ve iskemle aldı. Osmanlı evlerinde Batı tarzı eşyalar, resim ve tablolar yer aldı. III. Yaz gecelerinde lalelerin altında ve yürüyen kaplumbağaların sırtında mumlar yakılıp şenlikler yapılmıştır. IV. Deniz yoluyla veya taşradan İstanbul’a gelenler sağlık kontrolünden geçirilerek bir bakıma karantina uygulanmıştır. Lale Devri’ndeki bu sosyal gelişmelerden hangileri Osmanlı toplumunu doğrudan etkilemiştir?",
+      "correct_answer": "E",
+      "predicted_answer": "E",
+      "is_correct": true,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "XVII. yüzyıldan itibaren Avrupa’ya kapitülasyonlarla verilen haklar genişletildi. Gümrük vergilerini yerli tüccarlardan az ödeyen Avrupalı tüccarlar, kendi ticaret mahkemelerini kurma hakkını da elde ettiler. Buna göre; I.   Yerli üretimin gelişimini artırdığı, II. Avrupalı tüccarların daha avantajlı hale geldiği, III.   Osmanlı’nın Avrupa’dan ekonomik destek aldığı bilgilerinden hangilerine ulaşılabilir?",
+      "correct_answer": "B",
+      "predicted_answer": "B",
+      "is_correct": true,
+      "raw_response": "B",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Avrupalı bir kral: “Güçlü donanmamız ve diplomasiden iyi anlayan politikacılarımız sayesinde üzerinde güneş batmayan bir imparatorluk kurmaya çalışıyorum. Osmanlı Devleti stratejik konumu, yer altı ve yer üstü kaynakları açısından ülkem için çok önemlidir.” ifadelerini kullanmıştır. Buna göre, yukarıda bahsedilen Avrupa devleti aşağıdakilerden hangisidir?",
+      "correct_answer": "D",
+      "predicted_answer": "D",
+      "is_correct": true,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "''İnsan yaşamı ile devlet yapısı birbirine benzer. Çocukluk, gençlik, olgunluk ve yaşlılık... Kişi nasıl bu evrelerden geçiyorsa devletler de aynı akıbeti yaşar. Nasıl ki tabipler her yaşa uygun ilaçlar ve perhizler uyguluyorsa devletin tabipleri de (yöneticiler) devletlerin yaşını fark edip ona göre reçete yazmalıdır. Kişi tabibin bilgisi ile ilaç ve perhizine uygun davranarak yaşamını uzatabildiği gibi devlet de bilgili ve deneyimli yöneticilerin elinde ömrünü uzatabilir. Hastaya bakan tabibin bilgili olması yetmez. Hastaya sözünü dinletmesi acı olsa bile ilaca devam etmesi gerekir. Toplumdaki hastalıklar için de yöneticilerin kesin ve süratli müdahalesi gerekmektedir.'' Katip Çelebi'nin devlet işleyişi ile ilgili bu tespitinde özellikle aşağıdakilerden hangisi üzerinde durulmuştur? ",
+      "correct_answer": "D",
+      "predicted_answer": "D",
+      "is_correct": true,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "I. İran üzerine seferler düzenlemiştir. II. Layihalar hazırlatarak sorunların kaynağını tespit etmeye çalışmıştır. III. İlk kez mali yıl bütçesi hazırlanmıştır. IV.   İçki, tütün kullanma ve sokağa çıkma yasaklarını uygulamıştır.  V.   Ekber ve Erşed uygulamasını başlatmıştır. Yukarıdakilerden hangileri IV. Murad dönemine ait gelişmelerden değildir? ",
+      "correct_answer": "E",
+      "predicted_answer": "C",
+      "is_correct": false,
+      "raw_response": "C",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Aşağıdakilerden hangisi Yeni Çağ'da Osmanlı merkezî otoritesinin bozulmasının nedenlerinden biri değildir?",
+      "correct_answer": "E",
+      "predicted_answer": "E",
+      "is_correct": true,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Osmanlı Devleti’nin, “Arayış Yılları”nda merkezî otoritesinin zayıflaması iç isyanlara sebep olmuştur. Aşağıdakilerden hangisi Osmanlı Devleti’nde iç isyanların çıkmasında etkili değildir? ",
+      "correct_answer": "E",
+      "predicted_answer": "C",
+      "is_correct": false,
+      "raw_response": "C",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Osmanlı Devleti’nde ilk Türk matbaasının kullanılmaya başlanmasına bağlı olarak ortaya çıkan gelişmeler arasında aşağıdakilerden hangisi bulunmaz?",
+      "correct_answer": "D",
+      "predicted_answer": "D",
+      "is_correct": true,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Fransız İhtilali, önceki toplumsal ve siyasi düzenin tüm kurumlarını ortadan kaldırmaya yönelik bir seyir izledi. İhtilal, Avrupa’daki devlet yapılarını ortadan kaldırıp XIX. yy devrimleri için büyük bir yer açtı. Osmanlı Devleti hakimiyetindeki Yunanistan bu fikirlerden oldukça fazla etkilendi. Sırbistan’da Osmanlı yönetimine karşı gerçekleştirilen 1804-1813 ve 1815-1817 ayaklanmaları da Rus desteğini aldı.  Bu paragrafa göre Fransız İhtilali'nin sonuçları için aşağıdakilerden hangisi söylenemez?",
+      "correct_answer": "C",
+      "predicted_answer": "C",
+      "is_correct": true,
+      "raw_response": "C",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "- Tanzimat Fermanı'nın ilanı - Islahat Fermanı'nın ilanı - I. ve II. Meşrutiyet'in ilanı Yukarıda verilen Osmanlı tarihi ile ilgili gelişmelerin ortak özelliği aşağıdakilerden hangisidir?",
+      "correct_answer": "C",
+      "predicted_answer": "E",
+      "is_correct": false,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Osmanlı Devleti ile ilgili olarak, aşağıdakilerin hangisinde I. öncülde verilen durumun II. öncülde verilen duruma ortam hazırladığı söylenemez?",
+      "correct_answer": "C",
+      "predicted_answer": "C",
+      "is_correct": true,
+      "raw_response": "C",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "XVIII. yüzyıl sonlarına kadar Osmanlı Devleti ile ilişkileri iyi olan ancak çıkarları söz konusu olduğunda Osmanlı toprağı olan Mısır’ı işgal eden, Osmanlı Devleti aleyhine Rusya ile Tilsit Antlaşması’nı imzalayan Avrupa devleti aşağıdakilerden hangisidir? ",
+      "correct_answer": "A",
+      "predicted_answer": "A",
+      "is_correct": true,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Mısır Valisi .......... Paşa, ........... isyanını bastırmanın karşılığında Osmanlı Devleti’nden Mora ve Girit Valiliklerini istemiştir. Cümlede verilen boşluklara aşağıdaki kelimelerden hangileri yerleştirilmelidir? ",
+      "correct_answer": "A",
+      "predicted_answer": "A",
+      "is_correct": true,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Osmanlı Devleti, Kırım’ın Rusya’ya ait olduğunu aşağıdaki antlaşmalardan hangisiyle kabul etmiştir?",
+      "correct_answer": "B",
+      "predicted_answer": "D",
+      "is_correct": false,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Osmanlı Devleti'nin son döneminde köyden şehre göç nedenleri arasında; I.   Celali isyanları nedeniyle huzur ve güven ortamının bozulması, II. Sanayileşen şehirlerin çekim merkezlerine dönüşmesi, III. Köylülerin vergi yükünün artması durumlarından hangileri gösterilebilir?",
+      "correct_answer": "D",
+      "predicted_answer": "E",
+      "is_correct": false,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Mustafa Kemal’in yaklaşık üç yıl eğitim aldığı Manastır kentiyle ilgili aşağıda verilen bilgilerden hangisi yanlıştır?",
+      "correct_answer": "A",
+      "predicted_answer": "A",
+      "is_correct": true,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Ermeni sorununun ortaya çıkmasında; I. Osmanlı toprakları üzerinde emelleri olan devletlerin politikaları, II. Milliyetçilik akımının etkisi, III. General Harbord raporunun hazırlanması gibi gelişmelerden hangilerinin etkili olduğu söylenebilir?",
+      "correct_answer": "C",
+      "predicted_answer": "E",
+      "is_correct": false,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Kütahya - Eskişehir Savaşları sonrasında Türk ordusunun yok olmasını engellemek isteyen Mustafa Kemal’in uygulamış olduğu savaş stratejisi aşağıdakilerden hangisidir?",
+      "correct_answer": "C",
+      "predicted_answer": "C",
+      "is_correct": true,
+      "raw_response": "C",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Aşağıdakilerden hangisi Millî Mücadele Dönemi’nde imzalanan Ankara Antlaşması’nın sonuçlarından biri değildir?",
+      "correct_answer": "E",
+      "predicted_answer": "D",
+      "is_correct": false,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Lozan Antlaşması'na göre yabancı okulların Türk kanunlarına ve Türk eğitim kurallarına uymaları ve denetimlerinin Türk Millî Eğitim müfettişlerince yapılması kararlaştırılmıştır. Bu durumun temel amacı aşağıdakilerden hangisidir?",
+      "correct_answer": "E",
+      "predicted_answer": "D",
+      "is_correct": false,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Aşağıdaki gelişmelerden hangisinin, laik bir toplum yapısı oluşturmak için yapılan çalışmalardan biri olduğu savunulamaz?",
+      "correct_answer": "B",
+      "predicted_answer": "B",
+      "is_correct": true,
+      "raw_response": "B",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "- Rejim tartışmaları sona ermiştir. - Devlet başkanlığı sorunu çözülmüştür. Yukarıda verilen bilgiler aşağıdaki gelişmelerden hangisinin sonuçları arasında yer almaktadır?",
+      "correct_answer": "C",
+      "predicted_answer": "C",
+      "is_correct": true,
+      "raw_response": "C",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "•  Topraksız çiftçinin topraklandırılmaya çalışılması •  Tarım bölgelerinin oluşturulması •  Tohum ıslah istasyonlarının açılması Atatürk Dönemi’nde yapılan çalışmalar incelendiğinde;  I. Sosyal eşitliğin sağlanmaya çalışıldığı, II. Tarımın geliştirilmek istendiği, III. Modern tarımın teşvik edildiği verilenlerden hangilerine ulaşılabilir?",
+      "correct_answer": "E",
+      "predicted_answer": "E",
+      "is_correct": true,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Montrö Boğazlar Sözleşmesi'nin; l. Savaş zamanında, Türkiye savaşan ise, savaş gemilerinin geçişi konusunda Türk hükümeti tümüyle dilediği gibi davranabilecektir. II. Yabancı savaş gemileri, Boğazlardan geçmek için Türk hükümetine ön bildirimde bulunmalıdır. III. Barış zamanında ticaret gemileri Boğazlardan serbestçe geçebilecektir. hükümlerinden hangileri, Türkiye'nin Boğazlar üzerindeki egemenliğinin arttığını gösterir? ",
+      "correct_answer": "D",
+      "predicted_answer": "D",
+      "is_correct": true,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Aşağıdaki devletlerden hangisi ile Atatürk Dönemi'nde siyasi ilişki kurulmamıştır? ",
+      "correct_answer": "E",
+      "predicted_answer": "B",
+      "is_correct": false,
+      "raw_response": "B",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Aşağıdakilerden hangisi Atatürk önderliğinde kurulan Balkan Antantı'na üye ülkelerden biri değildir?",
+      "correct_answer": "D",
+      "predicted_answer": "A",
+      "is_correct": false,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Atatürk döneminin son başbakanı ile Türkiye Cumhuriyeti'nin ikinci cumhurbaşkanı aşağıdakilerden hangisinde doğru olarak sıralanmıştır?",
+      "correct_answer": "E",
+      "predicted_answer": "A",
+      "is_correct": false,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Aşağıdakilerden hangisi 1923'ten sonra Türk dış politikasında ele alınıp çözümlenmeye çalışılmış konulardan biri değildir?",
+      "correct_answer": "B",
+      "predicted_answer": "B",
+      "is_correct": true,
+      "raw_response": "B",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "ABD ve Fransa'nın öncülük ettiği Almanya, İngiltere, Belçika, Polonya, Çekoslavakya ve Rusya gibi devletlerin katıldığı, dünya sorunlarının barış yoluyla çözülmesini esas alan çalışma aşağıdakilerden hangisidir?",
+      "correct_answer": "B",
+      "predicted_answer": "D",
+      "is_correct": false,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Aşağıdakilerden hangisi I. Dünya Savaşı sonrası dünya barışını sağlama ve koruma amacına yönelik gelişmelerden biri değildir? ",
+      "correct_answer": "E",
+      "predicted_answer": "D",
+      "is_correct": false,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "II. Dünya Savaşı sırasında henüz savaşa girmemiş olan ABD ile İngiltere arasında imzalanan Atlantik Bildirisi’nin bazı maddeleri; \"Savaştan sonra toprak kazanılmayacak, ilgili halkın onayı olmadan toprak değişikliği yapılmayacak, uluslar kendi geleceklerini kendileri saptayacaklar” şeklindedir. Atlantik Bildirisi’nin bu maddelerine bakılarak I. Dünya Savaşı devam ederken yayınlanan aşağıdaki hangi uluslararası belge ile benzerlik gösterdiği söylenebilir?",
+      "correct_answer": "B",
+      "predicted_answer": "B",
+      "is_correct": true,
+      "raw_response": "B",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "II. Dünya Savaşı sonrası; I. Japonya, II. İtalya, III. Almanya, IV. Kore topraklarının hangilerinde farklı rejimlerle yönetilen iki ayrı devlet kurulmuştur?",
+      "correct_answer": "E",
+      "predicted_answer": "E",
+      "is_correct": true,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "II. Dünya Savaşı sonrası aşağıdaki devletlerden hangileri \"Süper Güç\" haline gelmiştir?",
+      "correct_answer": "B",
+      "predicted_answer": "B",
+      "is_correct": true,
+      "raw_response": "B",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "ABD'nin, II. Dünya Savaşı'ndan sonra dünya liderliğini üstlenmek için özellikle Avrupa ülkelerine yaptığı geniş kapsamlı ekonomik yardım programı aşağıdakilerden hangisidir?",
+      "correct_answer": "A",
+      "predicted_answer": "A",
+      "is_correct": true,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "I. Çin                    II. Yugoslavya  III. Belçika                                                         IV. Danimarka       V. Kuzey Kore Yukarıda verilen devletlerden hangilerinin Soğuk Savaş Dönemi'nde Doğu Bloku içinde yer aldığı söylenebilir?",
+      "correct_answer": "B",
+      "predicted_answer": "D",
+      "is_correct": false,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Aşağıdaki devletlerin hangisinde komünist rejim uygulanmıştır?",
+      "correct_answer": "B",
+      "predicted_answer": "B",
+      "is_correct": true,
+      "raw_response": "B",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "1971’de siyasi içerikli şiddet olaylarının artması nedeniyle silahlı kuvvetlerin verdiği 12 Mart Muhtırası üzerine başbakanlıktan istifa eden devlet adamı aşağıdakilerden hangisidir?",
+      "correct_answer": "D",
+      "predicted_answer": "D",
+      "is_correct": true,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Aşağıdakilerden hangisi Cumhuriyet tarihimizin en büyük tarım, istihdam ve enerji alanındaki projesidir? ",
+      "correct_answer": "B",
+      "predicted_answer": "B",
+      "is_correct": true,
+      "raw_response": "B",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Aşağıdakilerden hangisi AB Eğitim ve Gençlik Programlarından biri değildir?",
+      "correct_answer": "D",
+      "predicted_answer": "D",
+      "is_correct": true,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Ebulfeyz Elçibey önderliğinde 1991'de bağımsızlığını ilan eden ülke aşağıdakilerden hangisidir? ",
+      "correct_answer": "B",
+      "predicted_answer": "B",
+      "is_correct": true,
+      "raw_response": "B",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Kadeş Antlaşması, dünya tarihinde eşitlik ilkesine dayanan en eski antlaşmadır. Antlaşma çivi yazısıyla gümüş plakalar üzerine dönemin diplomasi dili Akadca olarak yazılmıştır. Ayrıca Kadeş Antlaşması'nda Hitit kralının yanında kraliçenin de mührü bulunmaktadır. Bu antlaşmanın gümüş levhalara kazınmış olan asıl metinleri kayıptır. Mısır'da tapınakların duvarlarına kazınan antlaşmanın bir nüshası da, 1906 yılında Boğazköy (Boğazkale) kazılarında kil tablet olarak bulunmuş olup İstanbul Arkeoloji Müzesi'nde sergilenmektedir. Bu paragrafa göre, Kadeş Antlaşması üzerinde araştırma yapan bir tarihçinin, tarihe yardımcı bilim dallarının hangisinden faydalandığı söylenemez?",
+      "correct_answer": "E",
+      "predicted_answer": "D",
+      "is_correct": false,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "I. Tarih öncesi devirler bölümlere ayrılırken, insanların kullandığı araç ve gereçler esas alınmıştır. II. Tarih çağları, insanlığı etkileyen önemli olaylara göre birbirinden ayrılmıştır. Yukarıda verilen iki bilgiye bakılarak çıkarılacak en doğru yargı aşağıdakilerden hangisidir? ",
+      "correct_answer": "D",
+      "predicted_answer": "D",
+      "is_correct": true,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "“Tarihinin sürekliliğini kaybeden bir millet, her şeyini kaybetmeye mahkûmdur. Hafızası parça parça kopmuş bir akıl hastası gibi, geçmişiyle, hâtıralarıyla ve benliğini terkib eden bütün varlık unsurlarıyla ilgisi kesilmiştir. Yabancı tesir ve müdâhalelere, yabancı korumaya hazır ve muhtaç bir hâlde, önce bağımsızlığını sonra da bütün millî şahsiyetini ve varlığını kaybeder.” Peyami Safa, bu sözü ile tarih öğrenmenin hangi faydasını vurgulamıştır?",
+      "correct_answer": "D",
+      "predicted_answer": "D",
+      "is_correct": true,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Büyük Selçuklu Sultanı Melikşah’ın emriyle Ömer Hayyam başkanlığında kurulan bir astronomi heyetince hazırlanan Türk takvimi aşağıdakilerden hangisidir?",
+      "correct_answer": "D",
+      "predicted_answer": "D",
+      "is_correct": true,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "“Uygarlık” kavramını, “kültür” kavramından farklı kılan temel özellik aşağıdakilerden hangisidir?",
+      "correct_answer": "B",
+      "predicted_answer": "D",
+      "is_correct": false,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Uygarlıkların ortaya çıkışını ve yayılışını etkileyen faktörler arasında;  I.   Coğrafi II. Siyasi III.   Ekonomik koşulların hangileri yer alır? ",
+      "correct_answer": "E",
+      "predicted_answer": "E",
+      "is_correct": true,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Tarih öncesi dönemle ilgili bir araştırma yapan tarihçi, aşağıdaki bulgulardan hangisine ulaşmış olamaz?",
+      "correct_answer": "E",
+      "predicted_answer": "E",
+      "is_correct": true,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Hitit uygarlığına ait aşağıdaki bilgilerden hangisi yanlıştır?",
+      "correct_answer": "A",
+      "predicted_answer": "C",
+      "is_correct": false,
+      "raw_response": "C",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Türgişler, Emevilerle yaptıkları uzun savaşlar sonrasında Arapları yenmişler ve İslamiyet'in Orta Asya'ya yayılmasını engellemişlerdir. Buna göre aşağıdaki yargılardan hangisine ulaşılamaz?",
+      "correct_answer": "E",
+      "predicted_answer": "C",
+      "is_correct": false,
+      "raw_response": "C",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Orta Çağ’da konar-göçer yaşamı benimseyen topluluklarda aşağıdakilerden hangisinin görülmesi beklenir?",
+      "correct_answer": "C",
+      "predicted_answer": "A",
+      "is_correct": false,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Justinianus Kanunlarına göre; •  Kişiler evli olduklarını önceden yapılmış drahoma adı verilen bir sözleşmeyle ya da kilise görevlisi ve tanıklar huzurunda evlenme iradelerini beyan ederek ispat eder. •  Çocuğun evlilik esnasında doğumu soyunun sıhhati için yeterli değildir. Babanın doğumdan sonra kendisine gösterilen çocuğu kabul etmesi gerekir. Baba kabul etmezse çocuk sahipsiz olur, evden atılabilir veya öldürülebilir. İnsan Hakları Evrensel Beyannamesine göre; •  Ana ve çocuk özen ve yardım görme hakkına sahiptir. Bütün çocuklar evlilik içinde veya dışında doğsunlar aynı sosyal korunmadan faydalanırlar. durumlarına bakılarak aşağıdakilerden hangisi söylenemez?",
+      "correct_answer": "E",
+      "predicted_answer": "E",
+      "is_correct": true,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Orta Asya’da kurulan ilk Türk devletleri; I.   Çin, II.   Sasani, III.   Bizans devletlerinden hangileriyle ilişki kurmuştur?",
+      "correct_answer": "E",
+      "predicted_answer": "D",
+      "is_correct": false,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "I.   Türk kelimesini ilk kez devlet adında kullanan Kök Türklerdir. II.   Türkiye adı coğrafi bir bölge olarak Bizans kaynaklarında kullanılmıştır. III.   Ziya Gökalp’e göre Türk adı; töreli, kanun, nizam sahibi demektir. IV. Türk kelimesi Dîvân-ü Lügâti’t-Türk’te olgunluk çağı demektir. V.   Türkiye adı ilk kez Malazgirt Savaşı sonrasında kullanılmıştır. Türk adının anlamı ve Türkiye ifadesi ile ilgili numaralandırılmış bilgilerden hangisi yanlıştır?",
+      "correct_answer": "E",
+      "predicted_answer": "A",
+      "is_correct": false,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Orhun Yazıtları’na göre dünya hâkimiyeti, Tanrı tarafından Türk kağanlarına bir görev olarak verilmiştir. Bilge Kağan, yazıtında âdeta dünya hâkimiyetini gerçekleştirmiş bir hükümdar gibi konuşmaktadır. Orhun Yazıtları’nda geçen aşağıdaki ifadelerden hangisi bu durumu doğrular niteliktedir?",
+      "correct_answer": "A",
+      "predicted_answer": "A",
+      "is_correct": true,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Ki-Ok döneminden itibaren Çinli prenseslerin siyasi gücünden yararlanan Çin, Büyük Hun Devleti’ne casusluk yapmaları için elçiler ve hizmetkârlar göndermiştir. Bu durumun;  I. Ülkede isyan ve karışıklıkların çıkması, II. Hun Devleti’nin parçalanması, III. Çin’in Orta Asya’nın tamamına hâkim olması gelişmelerinden hangilerini ortaya çıkardığı söylenebilir?",
+      "correct_answer": "D",
+      "predicted_answer": "D",
+      "is_correct": true,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Türk tarihine ait bazı bilgiler şunlardır: I. Orta Asya’da bilinen ilk teşkilatlı Türk devletidir. II. Türk tarihinin ilk düzenli ordusunu kurmuşlardır. III. Orhun Yazıtları bu dönemin eserleridir. Yukarıda verilenlerden hangilerinin Asya Hun Devleti’ne ait olduğu söylenebilir?",
+      "correct_answer": "D",
+      "predicted_answer": "D",
+      "is_correct": true,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Aşağıdakilerden hangisi Orta Asya Türk göçlerinin sonuçlarından biri değildir?",
+      "correct_answer": "C",
+      "predicted_answer": "B",
+      "is_correct": false,
+      "raw_response": "B",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Günümüz Kara Kuvvetleri Komutanlığı'nın kuruluş tarihi olarak MÖ. 209’da ilk düzenli ordunun kuruluşunun kabul edilmesi aşağıdakilerden hangisinin göstergesidir? ",
+      "correct_answer": "B",
+      "predicted_answer": "A",
+      "is_correct": false,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Avrupa Hun hükümdarı Attila, 452 yılında İtalya'ya bir sefer düzenlemiş; Romalılar, Attila'dan Roma'yı ve kendilerini bağışlamasını istemişlerdir. Papanın ricası üzerine Attila, Roma'yı işgal edecek güce sahip olmasına rağmen bunu yapmamış ve geri çekilmiştir. Bu geri çekilmede; I. Ordunun çok yorulduğunu düşünmesi, II. Yönetimi oğulları arasında paylaştırmak istemesi, III.   Sasani Devleti üzerine sefere çıkmak istemesi, IV.   Batı Roma'nın gücünü kırdığına inanması, V. Roma'nın Hristiyan dünyası için kutsal bir merkez olması durumlarından hangilerinin etkisinden söz edilebilir?",
+      "correct_answer": "C",
+      "predicted_answer": "D",
+      "is_correct": false,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "I.   Yalancı peygamberler, II.   Hicri takvimin düzenlenmesi, III.   Ridde Olayı, IV.   Bazı kabilelerin zekat vermemesi, V.   Zatü's Savari Savaşı Hz. Ebubekir Dönemi ile ilgili olarak yukarıdakilerden hangileri söylenebilir?",
+      "correct_answer": "C",
+      "predicted_answer": "E",
+      "is_correct": false,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "İslam Devletinde   görülen; -   Savaşlarda elde edilen ganimetlerin beşte biri devlete bırakılırken geri kalanı askerler arasında paylaştırılmıştır. -   Hz. Ömer zamanında vergiler sistemli hale getirilmiş, gayrimüslimlere cizye vergisi getirilmiştir. -   Hz. Ömer zamanında fethedilen ülkeler idari yönden büyük illere ayrılmıştır. Bu gelişmeler; I. Askeri II.   İdari III. Mali alanlarından hangileriyle ilişkilendirilebilir?",
+      "correct_answer": "E",
+      "predicted_answer": "E",
+      "is_correct": true,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "I.   Yönetimde dini kuralların uygulanması, II.   Müslümanlar arasında görüş ayrılıklarının yaşanması, III.   Halifeliğin saltanata dönüştürülmesi Yukarıdaki bilgilerden hangileri Emeviler Dönemi’ni Dört Halife Dönemi’nden ayıran özellikler arasında yer almaktadır?",
+      "correct_answer": "C",
+      "predicted_answer": "E",
+      "is_correct": false,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "-   Büyük Selçuklu Devleti ile Bizans arasında yapılan ilk savaştır. -   Savaşın en önemli sebebi Bizans'ın artan Selçuklu baskısından kurtulmak istemesidir. -   Anadolu'ya yapılan Türk akınları hızlanmıştır. -   Doğu Anadolu Bölgesi Selçuklu hakimiyetine girmeye başlamıştır. Yukarıda özellikleri verilen savaş aşağıdakilerden hangisidir?",
+      "correct_answer": "E",
+      "predicted_answer": "A",
+      "is_correct": false,
+      "raw_response": "A",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Büyük Selçuklu Devleti ile Bizans İmparatorluğu arasında meydana  gelen Malazgirt Savaşı’nın; I. Haçlı Seferleri’ne neden olması, II.   Bizans’ın Anadolu’daki üstünlüğünün sona ermesi, III.   Türk kültürünün Avrupa’da yayılması durumlarından hangilerine zemin hazırladığı söylenebilir?",
+      "correct_answer": "C",
+      "predicted_answer": "E",
+      "is_correct": false,
+      "raw_response": "E",
+      "mode": "zero_shot"
+    },
+    {
+      "question": "Kutadgu Bilig’de devlet teşkilatının özellikleri şu şekilde dile getirilmiştir: “Memleket tutmak için çok askerve ordu lazımdır, askeri beslemek içinde çok mal ve servete ihtiyaç vardır. Bu malı elde etmek için halkın zengin olması gerektir, halkın zengin olması için de doğru kanunlar konulmalıdır. Bunlardan biri ihmal edilirse dördü de kalır, dördü birden ihmal edilirse beylik çözülmeye yüz tutar.” Buna göre; Kutagu Bilig’de devletin güçlü olması için aşağıdakilerden hangisinin önemi üzerinde durulmamıştır?",
+      "correct_answer": "D",
+      "predicted_answer": "D",
+      "is_correct": true,
+      "raw_response": "D",
+      "mode": "zero_shot"
+    }
+  ]
+}

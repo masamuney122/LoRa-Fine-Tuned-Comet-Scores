@@ -1,0 +1,12 @@
+{
+  "total_raw_train": 205756,
+  "total_raw_test": 3000,
+  "filtered_train": 10000,
+  "filtered_test": 500,
+  "formatted_train": 9500,
+  "formatted_val": 500,
+  "formatted_test": 500,
+  "en_tr_train": 10000,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "max_seq_length": 256
+}

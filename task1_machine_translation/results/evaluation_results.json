@@ -1,0 +1,68 @@
+{
+  "base_model": {
+    "name": "Qwen/Qwen2.5-7B-Instruct (Zero-shot)",
+    "comet_scores": {
+      "en-tr": {
+        "system_score": 0.7256595759391785,
+        "num_samples": 500,
+        "avg_segment_score": 0.7256595759391785,
+        "min_score": 0.2822572886943817,
+        "max_score": 0.9924641251564026
+      }
+    }
+  },
+  "finetuned_model": {
+    "name": "Qwen/Qwen2.5-7B-Instruct + LoRA",
+    "comet_scores": {
+      "en-tr": {
+        "system_score": 0.8021125190854073,
+        "num_samples": 500,
+        "avg_segment_score": 0.8021125190854073,
+        "min_score": 0.2344944179058075,
+        "max_score": 0.9924641251564026
+      }
+    }
+  },
+  "comparison": {
+    "en-tr": {
+      "base_score": 0.7256595759391785,
+      "finetuned_score": 0.8021125190854073,
+      "improvement": 0.07645294314622875,
+      "improvement_pct": 10.535648626600178
+    },
+    "tr-en": {
+      "base_score": 0.0,
+      "finetuned_score": 0.0,
+      "improvement": 0.0,
+      "improvement_pct": 0.0
+    },
+    "average": {
+      "base_score": 0.36282978796958926,
+      "finetuned_score": 0.40105625954270363,
+      "improvement": 0.03822647157311437
+    }
+  },
+  "sample_translations": [
+    {
+      "direction": "en-tr",
+      "source": "In 911 Call, Professor Admits to Shooting Girlfriend",
+      "reference": "Profesör 911'i Arayarak Kız Arkadaşını Öldürdüğünü İtiraf Etti",
+      "base_translation": "911 Çağrısında Profesör Kadını Okşamaya İlişkin Şeyleri İpucu Verdi",
+      "finetuned_translation": "911 Çağrısında Profesör Kadını Vurduğunu İddia Etti"
+    },
+    {
+      "direction": "en-tr",
+      "source": "In a 911 call, his voice only slightly shaky, college professor Shannon Lamb told police he had shot his girlfriend and officers needed to get over to their house.",
+      "reference": "911'i arayan Üniversite Profesörü Shannon Lamb, polise kız arkadaşını silahla vurduğunu ve polisin evlerin gelmesi gerektiğini sesi yalnızca biraz titrek şekilde söyledi.",
+      "base_translation": "911 aramasında, sadece biraz titreyen sesle üniversite profesörü Shannon Lamb poliçeye telefon yaparak, annesini vurmuş ve polislerin evine hızlı bir şekilde gelebilmeleri gerektiğini söyledi.",
+      "finetuned_translation": "Öğrenci bir 911 arama telefonuyla polise hitaben, derinlemesinden titremeyen sesiyle üniversite profesörü Shannon Lamb, annesini vurmuş ve polis o eve gelmesi gerektiğini söyledi."
+    },
+    {
+      "direction": "en-tr",
+      "source": "Lamb made a point to say his \"sweet dog\" was there alive and probably upset, and said the dead woman's family contacts could be found on her phone.",
+      "reference": "Lamb, \"sevimli köpeğinin\" canlı ve muhtemelen üzgün olduğunu ve ölen kadının ailesinin telefonlarının kadının cep telefonunda bulunabileceğini belirtti.",
+      "base_translation": "Lamb, \"karımlı köpeğim çok üzüldüğünü\" dedi ve belirtti ki, ölen kadının aile iletişim bilgileri telefonunda olabilir.",
+      "finetuned_translation": "Lamb, \"sıcak köpeğinin\" burada ve muhtemelen üzgün olduğunu söyleyerek, ölü kadının ailesinin telefonundan ulaşılabilir olduğunu söyledi."
+    }
+  ]
+}

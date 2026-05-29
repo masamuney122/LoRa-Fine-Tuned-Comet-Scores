@@ -1,0 +1,30 @@
+{
+  "zero_shot": {
+    "accuracy": 0.5428571428571428,
+    "correct": 57,
+    "total": 105
+  },
+  "rag": {
+    "accuracy": 0.580952380952381,
+    "correct": 61,
+    "total": 105
+  },
+  "improvement": {
+    "absolute": 0.03809523809523818,
+    "percentage": 3.809523809523818
+  },
+  "analysis": {
+    "both_correct": 45,
+    "rag_helped": 16,
+    "rag_hurt": 12,
+    "both_wrong": 32
+  },
+  "config": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "embedding_model": "intfloat/multilingual-e5-large",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "top_k": 5,
+    "vector_db": "ChromaDB"
+  }
+}

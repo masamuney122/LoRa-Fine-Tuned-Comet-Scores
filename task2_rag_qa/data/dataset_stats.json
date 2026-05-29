@@ -1,0 +1,13 @@
+{
+  "total_dataset_size": 105,
+  "history_questions": 105,
+  "answer_distribution": {
+    "A": 13,
+    "E": 31,
+    "D": 21,
+    "C": 20,
+    "B": 20
+  },
+  "subject_column": null,
+  "dataset_source": "AYueksel/TurkishMMLU"
+}

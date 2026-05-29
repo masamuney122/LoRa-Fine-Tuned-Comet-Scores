@@ -1,0 +1,39 @@
+{
+  "num_books": 3,
+  "books": [
+    {
+      "title": "15144549_11._SINIF_TARYH_DERSY_1._unite_ders_notu.pdf",
+      "length": 28874
+    },
+    {
+      "title": "2._dnm_tarih_notlar.pdf",
+      "length": 49095
+    },
+    {
+      "title": "Turkdevrim_kurtulussavasi.pdf",
+      "length": 97755
+    }
+  ],
+  "total_characters": 175724,
+  "chunking": {
+    "strategy": "RecursiveCharacterTextSplitter",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "separators": [
+      "\n\n",
+      "\n",
+      ". ",
+      " ",
+      ""
+    ],
+    "total_chunks": 387,
+    "chunks_per_article": {
+      "15144549_11._SINIF_TARYH_DERSY_1._unite_ders_notu.pdf": 64,
+      "2._dnm_tarih_notlar.pdf": 111,
+      "Turkdevrim_kurtulussavasi.pdf": 212
+    }
+  },
+  "embedding_model": "intfloat/multilingual-e5-large",
+  "vector_database": "ChromaDB",
+  "collection_name": "turkish_history"
+}
